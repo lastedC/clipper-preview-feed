@@ -1,8 +1,6 @@
 clipper-update-v1
-version=0.1.0-alpha.1
-build=1
+version=0.1.0-alpha.2
+build=2
 
-- First Windows friends alpha candidate. Not yet distributed to testers.
-- Improved capture pacing toward 60 fps, including during gameplay.
-- Added in-app update notices with version, build number and patch notes.
-- If Shift+F6 does not work in a focused game, try rebinding Save clip to Ctrl+Alt+F8.
+- Fixed Start with Windows in the installed Clipper alpha. Turn it on in Settings > General to start Clipper in the tray when you sign in.
+- Start with Windows is off by default and respects the setting in Windows Startup apps.
