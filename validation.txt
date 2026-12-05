@@ -1,0 +1,8 @@
+clipper-update-v1
+version=0.1.0-alpha.1
+build=1
+
+- First Windows friends alpha.
+- Improved capture pacing toward 60 fps, including during gameplay.
+- Added in-app update notices with version, build number and patch notes.
+- If Shift+F6 does not work in a focused game, try rebinding Save clip to Ctrl+Alt+F8.
