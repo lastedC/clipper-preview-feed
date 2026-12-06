@@ -1,6 +1,6 @@
 clipper-update-v1
-version=0.1.0-alpha.2
-build=2
+version=0.1.0-alpha.3
+build=3
 
-- Fixed Start with Windows in the installed Clipper alpha. Turn it on in Settings > General to start Clipper in the tray when you sign in.
-- Start with Windows is off by default and respects the setting in Windows Startup apps.
+- Adds in-app background downloads and Install and restart for future updates.
+- Existing testers: use the Alpha 3 installer ZIP once to install the updater and enroll. Do not uninstall Clipper.
