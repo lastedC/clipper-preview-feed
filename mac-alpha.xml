@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Clipper Mac Friends Alpha</title><item><title>Clipper 0.1.0 (build 2)</title><sparkle:version>2</sparkle:version><sparkle:shortVersionString>0.1.0</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><description>&lt;p&gt;Background downloads, install and relaunch from the Library, safe restart after a clip save, and a cleaner navigation bar.&lt;/p&gt;</description><enclosure url="https://github.com/lastedC/clipper-preview-downloads/releases/download/mac-v0.1.0-alpha.2/Clipper-0.1.0-2-arm64.zip" type="application/octet-stream" sparkle:edSignature="GPZ4/A/mQw2X9D11duYHNQgExKtmucQbc4RzZVLzmyZi1XDilZ8yV1USCcO3hOQKiORlJ2lEldYvjFoFVYvmAg==" length="5941325"></enclosure></item></channel></rss><!-- sparkle-signatures:
+edSignature: MmI5nIs42U2xlx5dcye51+rFVYAqcAz0UXRon4+1X/At5qoZA0faMK7y8fWJBlCjTBOzBb8ZlJbU/5X7czqYBQ==
+length: 1130
+-->
