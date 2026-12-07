@@ -1,6 +1,7 @@
 clipper-update-v1
-version=0.1.0-alpha.3
-build=3
+version=0.1.0-alpha.4
+build=4
 
-- Adds in-app background downloads and Install and restart for future updates.
-- Existing testers: use the Alpha 3 installer ZIP once to install the updater and enroll. Do not uninstall Clipper.
+- The Millennium redesign refreshes the Library, Player, and Settings with new icons, navigation history, and clearer controls.
+- The recorder now has its own panel in the status bar; the installed version is always visible.
+- Use Install and restart to apply background-downloaded updates.
