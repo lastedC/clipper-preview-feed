@@ -1,6 +1,6 @@
 clipper-update-v1
-version=0.1.0-alpha.5
-build=5
+version=0.1.0-alpha.6
+build=6
 
-Cutline 0.1.5 adds redesigned Settings, 30/60 fps, quality presets, monitor selection, and a live file-size estimate.
-Record system audio and a microphone as separate tracks or a single mix. Choose your mic, its input volume, and a clip confirmation sound.
+Cutline 0.1.6 makes the Windows Library discover updates without restarting and fixes Start with Windows after an in-app update.
+Move clips from the Library to the Recycle Bin after confirmation. The app is now called Clipper in Windows. The window background matches the Mac build, and About shows Channel: Alpha.
