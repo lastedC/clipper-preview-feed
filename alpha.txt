@@ -1,7 +1,7 @@
 clipper-update-v1
-version=0.1.0-alpha.7
-build=7
+version=0.1.0-alpha.8
+build=8
 
-- Added clip storage limits and optional, recoverable oldest-first cleanup with filters.
-- Improved the Library card actions and aligned the Editor and Settings audio sliders.
-- About shows the installed numeric version alongside the Alpha channel.
+- Redesigned editor with timeline thumbnails, audio waveforms, trim snapping and a smoother playhead.
+- Independent track volume and recoverable original clips after saving.
+- H.264 or HEVC recording on supported PCs. Fixed the microphone volume slider.
