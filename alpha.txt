@@ -1,6 +1,7 @@
 clipper-update-v1
-version=0.1.0-alpha.6
-build=6
+version=0.1.0-alpha.7
+build=7
 
-Cutline 0.1.6 makes the Windows Library discover updates without restarting and fixes Start with Windows after an in-app update.
-Move clips from the Library to the Recycle Bin after confirmation. The app is now called Clipper in Windows. The window background matches the Mac build, and About shows Channel: Alpha.
+- Added clip storage limits and optional, recoverable oldest-first cleanup with filters.
+- Improved the Library card actions and aligned the Editor and Settings audio sliders.
+- About shows the installed numeric version alongside the Alpha channel.
