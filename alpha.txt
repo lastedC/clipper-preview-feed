@@ -1,7 +1,6 @@
 clipper-update-v1
-version=0.1.0-alpha.8
-build=8
+version=0.1.0-alpha.9
+build=9
 
-- Redesigned editor with timeline thumbnails, audio waveforms, trim snapping and a smoother playhead.
-- Independent track volume and recoverable original clips after saving.
-- H.264 or HEVC recording on supported PCs. Fixed the microphone volume slider.
+- Clipper is now Frameheld, with a new app icon and tray artwork.
+- Your existing clips, settings and update channel stay in place. No reinstall needed.
