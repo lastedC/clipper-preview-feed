@@ -1,7 +1,6 @@
 clipper-update-v1
-version=0.1.0-alpha.4
-build=4
+version=0.1.0-alpha.5
+build=5
 
-- The Millennium redesign refreshes the Library, Player, and Settings with new icons, navigation history, and clearer controls.
-- The recorder now has its own panel in the status bar; the installed version is always visible.
-- Use Install and restart to apply background-downloaded updates.
+Cutline 0.1.5 adds redesigned Settings, 30/60 fps, quality presets, monitor selection, and a live file-size estimate.
+Record system audio and a microphone as separate tracks or a single mix. Choose your mic, its input volume, and a clip confirmation sound.
