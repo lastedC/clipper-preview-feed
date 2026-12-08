@@ -1,6 +1,6 @@
 clipper-update-v1
-version=0.1.0-alpha.11
-build=11
+version=0.1.0-alpha.12
+build=12
 
-- New clips appear in the Library as soon as they save.
-- General settings now offer Auto and fixed UI scaling choices.
+- Fixed saving edited clips and sped up compatible trims. Edit titles directly in the Library.
+- Short recorder cooldowns, a five-card notification stack, and remembered editor volume.
