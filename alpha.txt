@@ -1,6 +1,6 @@
 clipper-update-v1
-version=0.1.0-alpha.13
-build=13
+version=0.2.0-alpha.15
+build=15
 
-- Fixed an open Library not showing a freshly saved clip.
-- Expanded F1–F24 shortcut support on Windows and reduced the save notification wait.
+- Added Library filters, favourites, albums and bulk actions.
+- Refined the editor and reorganized Settings. Existing storage cleanup remains opt-in.
