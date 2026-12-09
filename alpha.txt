@@ -1,6 +1,6 @@
 clipper-update-v1
-version=0.1.0-alpha.12
-build=12
+version=0.1.0-alpha.13
+build=13
 
-- Fixed saving edited clips and sped up compatible trims. Edit titles directly in the Library.
-- Short recorder cooldowns, a five-card notification stack, and remembered editor volume.
+- Fixed an open Library not showing a freshly saved clip.
+- Expanded F1–F24 shortcut support on Windows and reduced the save notification wait.
