@@ -1,6 +1,7 @@
 clipper-update-v1
-version=0.2.0-alpha.15
-build=15
+version=0.2.1-alpha.16
+build=16
 
-- Added Library filters, favourites, albums and bulk actions.
-- Refined the editor and reorganized Settings. Existing storage cleanup remains opt-in.
+- Added screenshots, game-only capture, and Collections for clipped games.
+- Added microphone noise suppression, output controls, and HDR-to-SDR adjustment.
+- Improved Windows game recognition, capture display previews, and in-app release notes.
