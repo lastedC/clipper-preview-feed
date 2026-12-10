@@ -1,7 +1,8 @@
 clipper-update-v1
-version=0.2.1-alpha.16
-build=16
+version=0.2.2-alpha.17
+build=17
 
-- Added screenshots, game-only capture, and Collections for clipped games.
-- Added microphone noise suppression, output controls, and HDR-to-SDR adjustment.
-- Improved Windows game recognition, capture display previews, and in-app release notes.
+Windows: future updates install after you confirm, then automatically reopen Frameheld.
+The update log now shows the full release history and all listed fixes.
+Windows: batched writes reduce clip save overhead; notifications still appear after the save finishes.
+On Windows 0.2.1 or earlier, quit from the tray and use the 0.2.2 setup ZIP once. You do not need to uninstall. It installs the signed updater needed for future in-app installs.
