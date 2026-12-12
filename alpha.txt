@@ -1,8 +1,6 @@
 clipper-update-v1
-version=0.2.2-alpha.17
-build=17
+version=0.2.3-alpha.18
+build=18
 
-Windows: future updates install after you confirm, then automatically reopen Frameheld.
-The update log now shows the full release history and all listed fixes.
-Windows: batched writes reduce clip save overhead; notifications still appear after the save finishes.
-On Windows 0.2.1 or earlier, quit from the tray and use the 0.2.2 setup ZIP once. You do not need to uninstall. It installs the signed updater needed for future in-app installs.
+New opt-in beta editor with linked media, multitrack timelines, autosave, transforms, timeline export and shared Undo and Redo.
+Redesigned update dialog and smoother release history.
