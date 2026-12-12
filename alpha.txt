@@ -1,6 +1,6 @@
 clipper-update-v1
-version=0.2.3-alpha.18
-build=18
+version=0.2.4-alpha.19
+build=19
 
-New opt-in beta editor with linked media, multitrack timelines, autosave, transforms, timeline export and shared Undo and Redo.
-Redesigned update dialog and smoother release history.
+Restored the missing 0.2.3 release notes.
+Fixed clipped text and large gaps in release history.
