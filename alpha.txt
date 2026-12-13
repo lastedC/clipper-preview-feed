@@ -1,6 +1,13 @@
 clipper-update-v1
-version=0.2.4-alpha.19
-build=19
+version=0.2.5-alpha.20
+build=20
 
-Restored the missing 0.2.3 release notes.
-Fixed clipped text and large gaps in release history.
+Updates
+- Choose 120 or 144 fps on supported hardware. Game capture preserves the game's frame timing; desktop capture follows a fixed rate, capped by the display at high frame rates.
+- Expand the beta editor video preview to fullscreen, and press Escape to return to the timeline.
+- Smoother page transitions and controls respect Reduce Motion.
+
+Fixes
+- The Library footer no longer counts hidden originals or files that are not indexed in the Library.
+- Deleting an edited clip recycles its linked originals too. If a linked backup cannot be recycled, the clip stays in the Library.
+- Long release notes wrap and controls fit better at larger UI scales.
