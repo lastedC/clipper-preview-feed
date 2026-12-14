@@ -1,13 +1,12 @@
 clipper-update-v1
-version=0.2.5-alpha.20
-build=20
+version=0.2.6-alpha.21
+build=21
 
 Updates
-- Choose 120 or 144 fps on supported hardware. Game capture preserves the game's frame timing; desktop capture follows a fixed rate, capped by the display at high frame rates.
-- Expand the beta editor video preview to fullscreen, and press Escape to return to the timeline.
-- Smoother page transitions and controls respect Reduce Motion.
+- Create share links from the Library or editor. Links open a browser player and show a preview from the clip when pasted into supported chats.
+- See upload progress while a clip shares.
 
 Fixes
-- The Library footer no longer counts hidden originals or files that are not indexed in the Library.
-- Deleting an edited clip recycles its linked originals too. If a linked backup cannot be recycled, the clip stays in the Library.
-- Long release notes wrap and controls fit better at larger UI scales.
+- GeForce NOW game recordings crop the stream's black letterbox bars.
+- Library thumbnails stay available after sharing, and successful shares copy a link to the clipboard.
+- The Alpha installer includes the encoder support needed to create share links.
