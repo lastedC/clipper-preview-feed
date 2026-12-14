@@ -1,12 +1,13 @@
 clipper-update-v1
-version=0.2.6-alpha.21
-build=21
+version=0.2.7-alpha.22
+build=22
 
 Updates
-- Create share links from the Library or editor. Links open a browser player and show a preview from the clip when pasted into supported chats.
-- See upload progress while a clip shares.
+- Check share-link access or enter an invite code from Settings → General.
+- The beta editor has a playback bar in the clip preview and in fullscreen.
+- Delete, copy, and paste timeline selections, roll the cut between neighbouring pieces, and snap the razor to clip edges.
+- Preview media from the bin, drop clips with their audio tracks, and see where a drop will land. Insert drops make room by moving later pieces.
 
 Fixes
-- GeForce NOW game recordings crop the stream's black letterbox bars.
-- Library thumbnails stay available after sharing, and successful shares copy a link to the clipboard.
-- The Alpha installer includes the encoder support needed to create share links.
+- macOS and Windows show the same release history and updater notes, with platform-specific changes labelled.
+- The beta editor holds the last frame between clips instead of flashing black.
