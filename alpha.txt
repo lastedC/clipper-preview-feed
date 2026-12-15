@@ -1,13 +1,10 @@
 clipper-update-v1
-version=0.2.7-alpha.22
-build=22
+version=0.2.8-alpha.23
+build=23
 
 Updates
-- Check share-link access or enter an invite code from Settings → General.
-- The beta editor has a playback bar in the clip preview and in fullscreen.
-- Delete, copy, and paste timeline selections, roll the cut between neighbouring pieces, and snap the razor to clip edges.
-- Preview media from the bin, drop clips with their audio tracks, and see where a drop will land. Insert drops make room by moving later pieces.
+- Share clips up to two minutes on macOS and Windows. Frameheld compresses longer clips to fit the 100 MB upload limit.
+- Share messages now appear next to the Share button in the regular editor or at the bottom of the current page.
 
 Fixes
-- macOS and Windows show the same release history and updater notes, with platform-specific changes labelled.
-- The beta editor holds the last frame between clips instead of flashing black.
+- Windows: The Switch Game shortcut no longer disables itself when settings load. If it was cleared, set it again in Settings → Hotkeys.
