@@ -1,10 +1,7 @@
 clipper-update-v1
-version=0.2.8-alpha.23
-build=23
-
-Updates
-- Share clips up to two minutes on macOS and Windows. Frameheld compresses longer clips to fit the 100 MB upload limit.
-- Share messages now appear next to the Share button in the regular editor or at the bottom of the current page.
+version=0.2.9-alpha.24
+build=24
 
 Fixes
-- Windows: The Switch Game shortcut no longer disables itself when settings load. If it was cleared, set it again in Settings → Hotkeys.
+- macOS: Clip sharing and editor exports now fall back to software encoding if the hardware encoder is too busy.
+- macOS: Cancelling an export no longer waits for the hardware encoder to stop.
