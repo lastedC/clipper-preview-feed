@@ -1,7 +1,7 @@
 clipper-update-v1
-version=0.2.9-alpha.24
-build=24
+version=0.2.10-alpha.25
+build=25
 
-Fixes
-- macOS: Clip sharing and editor exports now fall back to software encoding if the hardware encoder is too busy.
-- macOS: Cancelling an export no longer waits for the hardware encoder to stop.
+Updates
+- A built-in game list recognises supported titles even without a launcher. Clips from recognised games appear in Collections.
+- Windows: The recorder recognises owner-added games by their exact executable path.
