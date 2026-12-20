@@ -1,7 +1,12 @@
 clipper-update-v1
-version=0.2.10-alpha.25
-build=25
+version=0.2.11-alpha.26
+build=26
 
-Updates
-- A built-in game list recognises supported titles even without a launcher. Clips from recognised games appear in Collections.
-- Windows: The recorder recognises owner-added games by their exact executable path.
+### Updates
+
+- The regular editor saves trim and audio adjustments without changing the original file. Upload shares only the selected range and applies each track’s volume.
+- Use Update link to replace a shared clip with the current edit without changing its URL.
+
+### Fixes
+
+- Uploads keep the selected version of the clip even if you change or restore it while the upload is preparing.
