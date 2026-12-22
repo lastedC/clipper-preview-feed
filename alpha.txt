@@ -1,12 +1,16 @@
 clipper-update-v1
-version=0.2.11-alpha.26
-build=26
+version=0.2.12-alpha.27
+build=27
 
-### Updates
+Updates
+- The clip shortcut works while you hold movement keys or extra game modifiers. Frameheld shows Saving clipÔÇª as soon as it accepts a save and can queue clips while the previous one writes.
+- If the save queue is full, Frameheld tells you. If you quit while clips are saving, it asks you to quit again after they finish.
+- Frameheld checks for corrected release notes in the background. The update log shows changes for your platform and keeps older releases under Older releases.
+- Choose which sources to record in Audio settings. Each source can use its own track and have its own volume.
+- Remove a link you shared from the Library or editor. You can also cancel an upload before it publishes.
 
-- The regular editor saves trim and audio adjustments without changing the original file. Upload shares only the selected range and applies each track’s volume.
-- Use Update link to replace a shared clip with the current edit without changing its URL.
-
-### Fixes
-
-- Uploads keep the selected version of the clip even if you change or restore it while the upload is preparing.
+Fixes
+- Storage cleanup moves eligible originals to Trash or Recycle Bin instead of permanently deleting them.
+- Automatic storage cleanup protects favourites.
+- The display picker refreshes when the recorder reports a change, and capture can recover from longer graphics-driver resets.
+- The invite dialog stays open if an invite is refused so you can correct it and try again.

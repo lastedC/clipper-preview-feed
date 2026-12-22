@@ -1,0 +1,408 @@
+{
+  "schema": 1,
+  "releases": [
+    {
+      "channel": "alpha",
+      "build": 27,
+      "version": "0.2.12",
+      "date": "Dec 21, 2026",
+      "month": "December 2026",
+      "updates": [
+        {"platform": "Windows", "text": "The clip shortcut works while you hold movement keys or extra game modifiers. Frameheld shows Saving clip… as soon as it accepts a save and can queue clips while the previous one writes."},
+        {"platform": "Windows", "text": "If the save queue is full, Frameheld tells you. If you quit while clips are saving, it asks you to quit again after they finish."},
+        {"platform": "Both", "text": "Frameheld checks for corrected release notes in the background. The update log shows changes for your platform and keeps older releases under Older releases."},
+        {"platform": "Both", "text": "Choose which sources to record in Audio settings. Each source can use its own track and have its own volume."},
+        {"platform": "Both", "text": "Remove a link you shared from the Library or editor. You can also cancel an upload before it publishes."}
+      ],
+      "fixes": [
+        {"platform": "Both", "text": "Storage cleanup moves eligible originals to Trash or Recycle Bin instead of permanently deleting them."},
+        {"platform": "Windows", "text": "Automatic storage cleanup protects favourites."},
+        {"platform": "Windows", "text": "The display picker refreshes when the recorder reports a change, and capture can recover from longer graphics-driver resets."},
+        {"platform": "macOS", "text": "The recorder reports failed saves and does less work checking for a game while it is already in front."},
+        {"platform": "Both", "text": "The invite dialog stays open if an invite is refused so you can correct it and try again."}
+      ]
+    },
+    {
+      "channel": "alpha",
+      "build": 26,
+      "version": "0.2.11",
+      "date": "Dec 20, 2026",
+      "month": "December 2026",
+      "updates": [
+        {"platform": "Both", "text": "The regular editor saves trim and audio adjustments without changing the original file. Upload shares only the selected range and applies each track’s volume."},
+        {"platform": "Both", "text": "Use Update link to replace a shared clip with the current edit without changing its URL."}
+      ],
+      "fixes": [
+        {"platform": "Both", "text": "Uploads keep the selected version of the clip even if you change or restore it while the upload is preparing."}
+      ]
+    },
+    {
+      "channel": "alpha",
+      "build": 25,
+      "version": "0.2.10",
+      "date": "Dec 19, 2026",
+      "month": "December 2026",
+      "updates": [
+        {"platform": "Both", "text": "A built-in game list recognises supported titles even without a launcher. Clips from recognised games appear in Collections."},
+        {"platform": "Windows", "text": "The recorder recognises owner-added games by their exact executable path."}
+      ],
+      "fixes": []
+    },
+    {
+      "channel": "alpha",
+      "build": 24,
+      "version": "0.2.9",
+      "date": "Dec 15, 2026",
+      "month": "December 2026",
+      "updates": [],
+      "fixes": [
+        {"platform": "macOS", "text": "Clip sharing and editor exports now fall back to software encoding if the hardware encoder is too busy."},
+        {"platform": "macOS", "text": "Cancelling an export no longer waits for the hardware encoder to stop."}
+      ]
+    },
+    {
+      "channel": "alpha",
+      "build": 23,
+      "version": "0.2.8",
+      "date": "Dec 15, 2026",
+      "month": "December 2026",
+      "updates": [
+        {"platform": "Both", "text": "Share clips up to two minutes on macOS and Windows. Frameheld compresses longer clips to fit the 100 MB upload limit."},
+        {"platform": "Both", "text": "Share messages now appear next to the Share button in the regular editor or at the bottom of the current page."}
+      ],
+      "fixes": [
+        {"platform": "Windows", "text": "The Switch Game shortcut no longer disables itself when settings load. If it was cleared, set it again in Settings → Hotkeys."}
+      ]
+    },
+    {
+      "channel": "alpha",
+      "build": 22,
+      "version": "0.2.7",
+      "date": "Dec 14, 2026",
+      "month": "December 2026",
+      "updates": [
+        {"platform": "Both", "text": "Check share-link access or enter an invite code from Settings → General."},
+        {"platform": "Both", "text": "The beta editor has a playback bar in the clip preview and in fullscreen."},
+        {"platform": "Both", "text": "Delete, copy, and paste timeline selections, roll the cut between neighbouring pieces, and snap the razor to clip edges."},
+        {"platform": "Both", "text": "Preview media from the bin, drop clips with their audio tracks, and see where a drop will land. Insert drops make room by moving later pieces."}
+      ],
+      "fixes": [
+        {"platform": "Both", "text": "macOS and Windows show the same release history and updater notes, with platform-specific changes labelled."},
+        {"platform": "Both", "text": "The beta editor holds the last frame between clips instead of flashing black."}
+      ]
+    },
+    {
+      "channel": "alpha",
+      "build": 21,
+      "version": "0.2.6",
+      "date": "Dec 14, 2026",
+      "month": "December 2026",
+      "updates": [
+        {"platform": "Both", "text": "Create share links from the Library or editor. Links open a browser player and show a preview from the clip when pasted into supported chats."},
+        {"platform": "Windows", "text": "See upload progress while a clip shares."}
+      ],
+      "fixes": [
+        {"platform": "Both", "text": "GeForce NOW game recordings crop the stream's black letterbox bars."},
+        {"platform": "Windows", "text": "Library thumbnails stay available after sharing, and successful shares copy a link to the clipboard."},
+        {"platform": "Windows", "text": "The Alpha installer includes the encoder support needed to create share links."}
+      ]
+    },
+    {
+      "channel": "alpha",
+      "build": 20,
+      "version": "0.2.5",
+      "date": "Dec 13, 2026",
+      "month": "December 2026",
+      "updates": [
+        {"platform": "Both", "text": "Choose 120 or 144 fps on supported hardware. Game capture preserves the game's frame timing; desktop capture follows a fixed rate, capped by the display at high frame rates."},
+        {"platform": "Both", "text": "Expand the beta editor video preview from its fullscreen control, and press Escape to return to the timeline."},
+        {"platform": "Both", "text": "Page transitions and control animations are smoother and respect Reduce Motion."}
+      ],
+      "fixes": [
+        {"platform": "Both", "text": "The Library footer counts visible Library clips, not hidden originals or files the Library does not track."},
+        {"platform": "Both", "text": "Deleting an edited clip also recycles its linked originals. If a linked backup cannot be recycled, the clip stays in the Library."},
+        {"platform": "Both", "text": "Long release notes wrap and controls fit better at larger UI scales."}
+      ]
+    },
+    {
+      "channel": "alpha",
+      "build": 19,
+      "version": "0.2.4",
+      "date": "Dec 12, 2026",
+      "month": "December 2026",
+      "updates": [],
+      "fixes": [
+        {"platform": "Both", "text": "The release history includes the missing 0.2.3 Alpha notes."},
+        {"platform": "Both", "text": "Long notes wrap and the extra space between sections is gone."}
+      ]
+    },
+    {
+      "channel": "alpha",
+      "build": 18,
+      "version": "0.2.3",
+      "date": "Dec 12, 2026",
+      "month": "December 2026",
+      "updates": [
+        {"platform": "Both", "text": "Try the opt-in beta editor in Settings → General. Arrange and trim media across multiple tracks, with snapping and shared Undo and Redo."},
+        {"platform": "Both", "text": "Link existing media without copying originals. Projects autosave, and you can apply transforms and export the timeline as a new clip."},
+        {"platform": "Both", "text": "The update dialog shows what’s new and switches from Download to Install when the update is ready."},
+        {"platform": "Both", "text": "The release history scrolls more smoothly."}
+      ],
+      "fixes": [
+        {"platform": "Windows", "text": "The bundled encoder supports beta timeline export, MKV previews, and imported stills and audio."}
+      ]
+    },
+    {
+      "channel": "alpha",
+      "build": 17,
+      "version": "0.2.2",
+      "date": "Dec 10, 2026",
+      "month": "December 2026",
+      "updates": [],
+      "fixes": [
+        {"platform": "Both", "text": "The update log shows older Alpha releases and lists documented fixes individually."},
+        {"platform": "Windows", "text": "The update log now includes missing Windows features and fixes."},
+        {"platform": "Both", "text": "Update and Bug fix labels line up with the first bullet, even when it wraps."},
+        {"platform": "Windows", "text": "Clip saves batch file writes to reduce storage overhead."},
+        {"platform": "Windows", "text": "The signed updater installs after Frameheld closes, then reopens the new version."}
+      ]
+    },
+    {
+      "channel": "alpha",
+      "build": 16,
+      "version": "0.2.1",
+      "date": "Dec 10, 2026",
+      "month": "December 2026",
+      "updates": [
+        {"platform": "Both", "text": "Capture only a supported game instead of your whole display. Game and launcher support varies by platform."},
+        {"platform": "Both", "text": "Take screenshots with a configurable shortcut and view them in the Library."},
+        {"platform": "Both", "text": "Browse the games you've captured in Collections, with cover art, search, sorting, and filters."},
+        {"platform": "Both", "text": "Choose which audio outputs to record and adjust their volume separately from the microphone."},
+        {"platform": "Both", "text": "Enable optional microphone noise suppression in Audio settings."},
+        {"platform": "Both", "text": "Use HDR adjustment to tone-map supported HDR capture to SDR."},
+        {"platform": "Both", "text": "Identify monitors from full-bleed previews in the display picker."},
+        {"platform": "Both", "text": "Open the release history from the version in the Library footer."},
+        {"platform": "Both", "text": "Shortcut letters and symbols are shown in matching square keycaps."},
+        {"platform": "Both", "text": "Get a separate notification when clipping starts in a recognized game."},
+        {"platform": "Windows", "text": "Recognize games from Steam, Epic, and other supported launchers. Use a shortcut to switch among detected games."},
+        {"platform": "Windows", "text": "Available updates use the same release-notes layout as the history."}
+      ],
+      "fixes": [
+        {"platform": "macOS", "text": "High-resolution editor playback is smoother."},
+        {"platform": "macOS", "text": "Supported fullscreen sessions stay detected when you switch away."},
+        {"platform": "macOS", "text": "Collection posters keep rounded corners and avoid baked-in blank gaps."},
+        {"platform": "Both", "text": "Newly captured games can get cover artwork without restarting the Library."},
+        {"platform": "Windows", "text": "Roblox installed via Bloxstrap can be recognized again."},
+        {"platform": "Windows", "text": "The display picker no longer lists the primary monitor twice."},
+        {"platform": "Windows", "text": "Waiting for a recognized game shows a paused indicator instead of an error."},
+        {"platform": "Windows", "text": "Saved Fortnite media now appears in Collections."},
+        {"platform": "Windows", "text": "A reconnect in game mode no longer repeats the game-start notification."}
+      ]
+    },
+    {
+      "channel": "alpha",
+      "build": 15,
+      "version": "0.2.0",
+      "date": "Dec 9, 2026",
+      "month": "December 2026",
+      "updates": [
+        {"platform": "Both", "text": "Find clips with compact Library filters and use bulk actions without hiding the filters."},
+        {"platform": "Both", "text": "Albums now include Favourites, inline creation, search, sorting, and filters."},
+        {"platform": "Both", "text": "The editor has a compact track mixer. Share copies the saved video file to the clipboard."},
+        {"platform": "Both", "text": "Recording, audio, notification previews, and storage limits are easier to configure."},
+        {"platform": "macOS", "text": "Display selection shows monitor previews when Screen Recording is allowed."}
+      ],
+      "fixes": [
+        {"platform": "Both", "text": "Updating no longer re-enables automatic storage cleanup if you turned it off."}
+      ]
+    },
+    {
+      "channel": "alpha",
+      "build": 13,
+      "version": "0.1.13",
+      "date": "Dec 9, 2026",
+      "month": "December 2026",
+      "updates": [
+        {"platform": "Windows", "text": "Function keys F1 through F24 can be used with modifiers in hotkeys."}
+      ],
+      "fixes": [
+        {"platform": "Windows", "text": "Saved clips appear in the open Library without reopening it."},
+        {"platform": "Windows", "text": "The save notification arrives sooner."},
+        {"platform": "macOS", "text": "The Library restores your custom storage limit when reopened."},
+        {"platform": "macOS", "text": "Capture retries after sleep, and Restart Capture works from a stopped state without overriding manual pause."}
+      ]
+    },
+    {
+      "channel": "alpha",
+      "build": 12,
+      "version": "0.1.12",
+      "date": "Dec 8, 2026",
+      "month": "December 2026",
+      "updates": [
+        {"platform": "Both", "text": "Edit clip titles directly in the Library."},
+        {"platform": "Both", "text": "The editor remembers your playback volume."},
+        {"platform": "Both", "text": "Desktop notifications keep the five newest cards."},
+        {"platform": "macOS", "text": "Click the running Frameheld recorder to reopen the Library."}
+      ],
+      "fixes": [
+        {"platform": "Both", "text": "Compatible trims finish faster."},
+        {"platform": "macOS", "text": "Storage limits are kept when you reopen or update Frameheld."},
+        {"platform": "Windows", "text": "Saving an edited clip works correctly again."}
+      ]
+    },
+    {
+      "channel": "alpha",
+      "build": 11,
+      "version": "0.1.11",
+      "date": "Dec 8, 2026",
+      "month": "December 2026",
+      "updates": [
+        {"platform": "Both", "text": "Auto UI scaling follows your monitor. You can also choose a fixed interface size."},
+        {"platform": "macOS", "text": "Add global shortcuts with Option–Command and a letter, number, or function key."},
+        {"platform": "macOS", "text": "Existing installations can adopt the Frameheld name in Finder without losing clips or settings."}
+      ],
+      "fixes": [
+        {"platform": "Both", "text": "New clips appear in the Library without waiting for the storage tally."}
+      ]
+    },
+    {
+      "channel": "alpha",
+      "build": 10,
+      "version": "0.1.10",
+      "date": "Dec 8, 2026",
+      "month": "December 2026",
+      "updates": [
+        {"platform": "Both", "text": "Clip notifications show the newest saves first, with a cleaner icon and automatic dismissal."},
+        {"platform": "macOS", "text": "Audio tracks are labelled more clearly in the editor."},
+        {"platform": "Windows", "text": "Refined the About page."}
+      ],
+      "fixes": []
+    },
+    {
+      "channel": "alpha",
+      "build": 9,
+      "version": "0.1.9",
+      "date": "Dec 8, 2026",
+      "month": "December 2026",
+      "updates": [
+        {"platform": "Both", "text": "Clipper is now Frameheld, with new app and recorder artwork. Existing clips and settings stay in place."}
+      ],
+      "fixes": []
+    },
+    {
+      "channel": "alpha",
+      "build": 8,
+      "version": "0.1.8",
+      "date": "Dec 8, 2026",
+      "month": "December 2026",
+      "updates": [
+        {"platform": "Both", "text": "The redesigned editor adds timeline thumbnails, trim snapping, audio waveforms, and individual track volumes."},
+        {"platform": "Both", "text": "Save Clip retains a recoverable original, and storage cleanup can reclaim old backups."},
+        {"platform": "Windows", "text": "Record in HEVC when supported; H.264 remains the default."}
+      ],
+      "fixes": [
+        {"platform": "macOS", "text": "A shortcut conflict now reports an error instead of getting stuck on Saving."},
+        {"platform": "Windows", "text": "The microphone volume slider no longer jumps back while saving."}
+      ]
+    },
+    {
+      "channel": "alpha",
+      "build": 7,
+      "version": "0.1.7",
+      "date": "Dec 8, 2026",
+      "month": "December 2026",
+      "updates": [
+        {"platform": "Both", "text": "Set a storage limit with optional oldest-first cleanup and filters for which clips can be removed."},
+        {"platform": "Both", "text": "Refined the Library card actions and unified the volume sliders in Settings and the editor."},
+        {"platform": "macOS", "text": "New installs start with Shift–Command–C to save, Shift–Command–P to pause, and Shift–Command–L for the Library."}
+      ],
+      "fixes": []
+    },
+    {
+      "channel": "alpha",
+      "build": 6,
+      "version": "0.1.6",
+      "date": "Dec 8, 2026",
+      "month": "December 2026",
+      "updates": [
+        {"platform": "Both", "text": "About shows the Alpha channel, and both apps use the same black window background."},
+        {"platform": "Windows", "text": "The app appears as Clipper in Start and Installed apps, without breaking existing update enrollment."}
+      ],
+      "fixes": [
+        {"platform": "macOS", "text": "Custom Command–Shift shortcuts accept letters and numbers, except shortcuts reserved by macOS."},
+        {"platform": "Windows", "text": "The open Library checks for updates without needing a restart."},
+        {"platform": "Windows", "text": "Start with Windows uses the right app identity after an update."},
+        {"platform": "Windows", "text": "Delete from the Library moves a clip to the Recycle Bin after confirmation."}
+      ]
+    },
+    {
+      "channel": "alpha",
+      "build": 5,
+      "version": "0.1.5",
+      "date": "Dec 8, 2026",
+      "month": "December 2026",
+      "updates": [
+        {"platform": "Both", "text": "Settings has a new About page, recording controls, and a live clip size estimate."},
+        {"platform": "Both", "text": "Record system audio and microphone as separate tracks or a mix, with microphone device and volume controls."},
+        {"platform": "Both", "text": "Customize the clip-saved popup and confirmation sound."},
+        {"platform": "macOS", "text": "Move the existing Library in the background when changing clip folders."}
+      ],
+      "fixes": []
+    },
+    {
+      "channel": "alpha",
+      "build": 4,
+      "version": "0.1.0 Alpha 4",
+      "date": "Dec 7, 2026",
+      "month": "December 2026",
+      "updates": [
+        {"platform": "macOS", "text": "Use the Library player to review clips, save a trimmed copy, reveal a clip in Finder, or move it to Trash."},
+        {"platform": "macOS", "text": "Start at login can open only the menu-bar recorder. Global shortcuts show Mac modifier symbols."},
+        {"platform": "Windows", "text": "The Millennium redesign refreshes the Library, Player, and Settings, with recorder status in the footer."}
+      ],
+      "fixes": []
+    },
+    {
+      "channel": "alpha",
+      "build": 3,
+      "version": "0.1.0 Alpha 3",
+      "date": "Dec 6–7, 2026",
+      "month": "December 2026",
+      "updates": [
+        {"platform": "Windows", "text": "A signed updater can download in the background and install only when you choose to restart."}
+      ],
+      "fixes": [
+        {"platform": "macOS", "text": "Restored missing Library thumbnails."},
+        {"platform": "macOS", "text": "Tightened the spacing between the macOS window controls and navigation arrows."},
+        {"platform": "macOS", "text": "The Encoder card explains missing Screen Recording permission and links to the right settings."},
+        {"platform": "macOS", "text": "Custom shortcuts accept letters and digits and show Command and Option."}
+      ]
+    },
+    {
+      "channel": "alpha",
+      "build": 2,
+      "version": "0.1.0 Alpha 2",
+      "date": "Dec 5–7, 2026",
+      "month": "December 2026",
+      "updates": [
+        {"platform": "macOS", "text": "Updates can download in the background and wait for Install and Relaunch. Active clip saves can finish before the restart."}
+      ],
+      "fixes": [
+        {"platform": "macOS", "text": "Removed the small extra icon beside the navigation buttons."},
+        {"platform": "Windows", "text": "Start with Windows starts the recorder in the tray at sign-in and respects Windows startup settings."}
+      ]
+    },
+    {
+      "channel": "alpha",
+      "build": 1,
+      "version": "0.1.0 Alpha 1",
+      "date": "Dec 5–7, 2026",
+      "month": "December 2026",
+      "updates": [
+        {"platform": "macOS", "text": "First Mac tester build with an instant replay recorder in the menu bar and a Library."},
+        {"platform": "Windows", "text": "First Windows tester build with instant replay, the Library and player, and trim-copy export."}
+      ],
+      "fixes": []
+    }
+  ]
+}
