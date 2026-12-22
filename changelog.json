@@ -3,6 +3,38 @@
   "releases": [
     {
       "channel": "alpha",
+      "build": 29,
+      "version": "0.3.0",
+      "date": "Dec 22, 2026",
+      "month": "December 2026",
+      "updates": [
+        {"platform": "Both", "text": "Customise the trim and project editor layouts by moving and resizing panels and tools, and choose individual module options."},
+        {"platform": "Both", "text": "Use Edit as project to create an editing project, and find, reopen, rename, filter or delete saved projects from a Library-style Projects page."},
+        {"platform": "Both", "text": "Frameheld supports a signed game catalog that can refresh supported game identities and artwork lookup information without a new app release."},
+        {"platform": "Both", "text": "Added standalone game recognition for Wuthering Waves, Genshin Impact, Honkai: Star Rail and Zenless Zone Zero."},
+        {"platform": "Windows", "text": "Added standalone recognition for Silver Palace."},
+        {"platform": "Both", "text": "Add projects to Favourites alongside clips. Use the same Grid or List view, search, sorting and filters as the Library."},
+        {"platform": "Both", "text": "Share a project as a rendered video, and update or remove its existing share link from the project menu."},
+        {"platform": "Both", "text": "Shared video pages have refreshed playback controls and show when the current video was updated."}
+      ],
+      "fixes": [
+        {"platform": "Both", "text": "The Library warns when deleting clips that are used by editing projects. Automatic cleanup protects project-linked clips."},
+        {"platform": "Windows", "text": "Existing projects are checked during the Library scan before automatic cleanup can retire clips; unreadable project references remain protected."},
+        {"platform": "Windows", "text": "AIFF audio import is temporarily unavailable on Windows. Existing project links are preserved; convert AIFF audio to WAV, MP3 or AAC before using it. Exports warn if unsupported linked audio is still used."},
+        {"platform": "Both", "text": "Project transfers and storage cleanup recheck linked media; missing or unreadable references remain protected instead of risking deletion."},
+        {"platform": "Both", "text": "Project sharing pins the selected source media before rendering, so changing a file mid-upload cannot silently substitute another source."},
+        {"platform": "Both", "text": "Project sharing detects linked clip revisions as well as timeline edits. Externally linked files can still be explicitly updated."},
+        {"platform": "Both", "text": "Projects cannot be deleted while a share is in progress, and a deletion cannot race a new share."},
+        {"platform": "Both", "text": "Project cards show the arranged timeline duration rather than the original clip length."},
+        {"platform": "Both", "text": "Favourites keep clip and project actions separate, with matching search, sort, selection and playback behaviour."},
+        {"platform": "Both", "text": "Project shares check source availability and size, keep rendering within supported limits and enforce the 100 MB final upload limit."},
+        {"platform": "Both", "text": "The first tap on hidden shared-video controls now reveals them without accidentally muting, pausing or seeking."},
+        {"platform": "Both", "text": "Leaving an edited project protects unsaved changes and prevents an older navigation request from reopening the wrong editor."},
+        {"platform": "Both", "text": "Autosaving projects keeps linked clips protected and does not recreate a project after deletion."}
+      ]
+    },
+    {
+      "channel": "alpha",
       "build": 28,
       "version": "0.2.13",
       "date": "Dec 22, 2026",
