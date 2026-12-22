@@ -3,6 +3,21 @@
   "releases": [
     {
       "channel": "alpha",
+      "build": 28,
+      "version": "0.2.13",
+      "date": "Dec 22, 2026",
+      "month": "December 2026",
+      "updates": [
+        {"platform": "Both", "text": "New clip share links use share.frameheld.com. Previously shared links continue to work at their original addresses."},
+        {"platform": "Both", "text": "Frameheld loads the latest release notes from its own update service, with the original GitHub source available as a fallback."},
+        {"platform": "Both", "text": "Update checks now use updates.frameheld.com, with a fallback to the original update feed if the new service is unavailable or reports no newer build."}
+      ],
+      "fixes": [
+        {"platform": "Both", "text": "Sharing verifies that a returned link belongs to Frameheld and that replacing a shared clip preserves its original link ID."}
+      ]
+    },
+    {
+      "channel": "alpha",
       "build": 27,
       "version": "0.2.12",
       "date": "Dec 21, 2026",
