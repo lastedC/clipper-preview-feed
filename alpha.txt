@@ -1,28 +1,19 @@
 clipper-update-v1
-version=0.3.0-alpha.29
-build=29
+version=0.3.1-alpha.30
+build=30
 
 Updates
-- Customise the trim and project editor layouts by moving and resizing panels and tools, and choose individual module options.
-- Use Edit as project to create an editing project, and find, reopen, rename, filter or delete saved projects from a Library-style Projects page.
-- Frameheld supports a signed game catalog that can refresh supported game identities and artwork lookup information without a new app release.
-- Added standalone game recognition for Wuthering Waves, Genshin Impact, Honkai: Star Rail and Zenless Zone Zero.
-- Added standalone recognition for Silver Palace.
-- Add projects to Favourites alongside clips. Use the same Grid or List view, search, sorting and filters as the Library.
-- Share a project as a rendered video, and update or remove its existing share link from the project menu.
-- Shared video pages have refreshed playback controls and show when the current video was updated.
+- Customise notifications individually for clips, screenshots, game capture, capture status and problems, and choose which corner of the screen they appear in.
+- AV1 recording is available only when compatible hardware encoding and decoding are detected for the selected capture target. Actual encoder availability varies by device.
+- Frameheld warns when a recognised application's elevated permissions may prevent clipping shortcuts and suggests using the tray icon instead. Frameheld itself stays unelevated.
+- Performance reporting and the feedback form remain temporarily unavailable while privacy and abuse-prevention safeguards are reviewed. No performance reports or feedback attachments are sent by this release.
+- About now shows the installed release channel. Alpha remains the current tester channel; Dev is private, and Beta and Release are not available yet.
 
 Fixes
-- The Library warns when deleting clips that are used by editing projects. Automatic cleanup protects project-linked clips.
-- Existing projects are checked during the Library scan before automatic cleanup can retire clips; unreadable project references remain protected.
-- AIFF audio import is temporarily unavailable on Windows. Existing project links are preserved; convert AIFF audio to WAV, MP3 or AAC before using it. Exports warn if unsupported linked audio is still used.
-- Project transfers and storage cleanup recheck linked media; missing or unreadable references remain protected instead of risking deletion.
-- Project sharing pins the selected source media before rendering, so changing a file mid-upload cannot silently substitute another source.
-- Project sharing detects linked clip revisions as well as timeline edits. Externally linked files can still be explicitly updated.
-- Projects cannot be deleted while a share is in progress, and a deletion cannot race a new share.
-- Project cards show the arranged timeline duration rather than the original clip length.
-- Favourites keep clip and project actions separate, with matching search, sort, selection and playback behaviour.
-- Project shares check source availability and size, keep rendering within supported limits and enforce the 100 MB final upload limit.
-- The first tap on hidden shared-video controls now reveals them without accidentally muting, pausing or seeking.
-- Leaving an edited project protects unsaved changes and prevents an older navigation request from reopening the wrong editor.
-- Autosaving projects keeps linked clips protected and does not recreate a project after deletion.
+- Trim-editor playback starts within the selected range and stops exactly at Out. You can still seek outside the range when paused to adjust the trim.
+- The clip-save sound and desktop notification switches work independently from the other notification preferences.
+- Changing the notification position now moves subsequent notifications to the selected corner.
+- Settings menus close correctly when they lose keyboard focus.
+- Codec selection preserves existing H.264 and HEVC compatibility and rejects unsupported AV1 targets rather than silently falling back to another encoder.
+- Development builds use separate application data and update identities and cannot send production sharing, feedback or performance reports.
+- The current Alpha update path retains the existing signed packages, legacy download feeds and background download with explicit installation.
