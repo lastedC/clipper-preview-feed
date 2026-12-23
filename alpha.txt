@@ -1,6 +1,11 @@
 clipper-update-v1
-version=0.3.2-alpha.31
-build=31
+version=0.3.3-alpha.32
+build=32
+
+Updates
+- Settings now has a dedicated Data collection section. Performance reporting and feedback remain unavailable pending separate privacy and infrastructure checks; no reports or feedback are sent.
 
 Fixes
-- Fixed a crash when opening the Library after the previous Alpha update.
+- Recording settings show prospective display capabilities while waiting for a game, then recheck the actual game capture target before recording.
+- You can change the preferred codec and clear a saved resolution cap while paused in game mode. Unsupported actual targets are checked before recording.
+- Unavailable performance reporting and feedback controls are skipped during keyboard navigation.

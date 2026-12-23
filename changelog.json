@@ -3,6 +3,21 @@
   "releases": [
     {
       "channel": "alpha",
+      "build": 32,
+      "version": "0.3.3",
+      "date": "Dec 23, 2026",
+      "month": "December 2026",
+      "updates": [
+        {"platform": "Both", "text": "Settings now has a dedicated Data collection section. Performance reporting and feedback remain unavailable pending separate privacy and infrastructure checks; no reports or feedback are sent."}
+      ],
+      "fixes": [
+        {"platform": "Windows", "text": "Recording settings show prospective display capabilities while waiting for a game, then recheck the actual game capture target before recording."},
+        {"platform": "Windows", "text": "You can change the preferred codec and clear a saved resolution cap while paused in game mode. Unsupported actual targets are checked before recording."},
+        {"platform": "Both", "text": "Unavailable performance reporting and feedback controls are skipped during keyboard navigation."}
+      ]
+    },
+    {
+      "channel": "alpha",
       "build": 31,
       "version": "0.3.2",
       "date": "Dec 23, 2026",
